@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us | VentureSphere</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+
+<nav class="navbar">
+
+<div class="logo">
+VentureSphere
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="funding.html">Funding</a></li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="mentors.html">Network</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="contact-hero">
+
+<h1>Partnership & Contact</h1>
+
+<p>
+Let's build the future together.
+</p>
+
+</section>
+
+<section class="contact-container">
+
+<div class="contact-info">
+
+<h2>Get In Touch</h2>
+
+<div class="info-box">
+<h3>Email</h3>
+<p>partners@venturesphere.com</p>
+</div>
+
+<div class="info-box">
+<h3>Phone</h3>
+<p>+1 234 567 890</p>
+</div>
+
+<div class="info-box">
+<h3>Office</h3>
+<p>New York, London, Singapore</p>
+</div>
+
+</div>
+
+<div class="contact-form-container">
+
+<form id="contactForm">
+
+<input
+type="text"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+placeholder="Email Address"
+required>
+
+<select required>
+
+<option value="">
+Inquiry Type
+</option>
+
+<option>
+Startup Funding
+</option>
+
+<option>
+Partnership
+</option>
+
+<option>
+Investor Relations
+</option>
+
+<option>
+Media Inquiry
+</option>
+
+</select>
+
+<textarea
+placeholder="Your Message"
+required>
+</textarea>
+
+<button
+type="submit"
+class="btn-primary">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<section class="faq-section">
+
+<h2 class="section-title">
+Frequently Asked Questions
+</h2>
+
+<div class="faq-item">
+
+<button class="faq-question">
+What stages do you invest in?
+</button>
+
+<div class="faq-answer">
+We invest from Seed to Series B.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+How long does the review process take?
+</button>
+
+<div class="faq-answer">
+Usually 2–4 weeks depending on the application.
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+Do you invest internationally?
+</button>
+
+<div class="faq-answer">
+Yes, we support founders globally.
+</div>
+
+</div>
+
+</section>
+
+<div id="contactModal" class="modal">
+
+<div class="modal-content">
+
+<h2>Message Sent!</h2>
+
+<p>
+Thank you for reaching out.
+We'll contact you shortly.
+</p>
+
+<button
+class="btn-primary"
+onclick="closeContactModal()">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+<script src="contact.js"></script>
+
+</body>
+</html>

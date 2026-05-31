@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Apply For Funding | VentureSphere</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+
+<nav class="navbar">
+
+<div class="logo">
+VentureSphere
+</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="mentors.html">Network</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="funding-hero">
+
+<h1>Startup Funding Application</h1>
+
+<p>
+Tell us about your startup and growth vision.
+</p>
+
+</section>
+
+<section class="application-section">
+
+<div class="application-container">
+
+<div class="progress-bar">
+
+<div class="progress-fill" id="progressFill"></div>
+
+</div>
+
+<form id="fundingForm">
+
+<!-- Founder Details -->
+
+<div class="form-section">
+
+<h2>Founder Information</h2>
+
+<div class="form-grid">
+
+<input
+type="text"
+placeholder="Founder Name"
+required>
+
+<input
+type="email"
+placeholder="Email Address"
+required>
+
+<input
+type="tel"
+placeholder="Phone Number"
+required>
+
+<input
+type="text"
+placeholder="LinkedIn Profile">
+
+</div>
+
+</div>
+
+<!-- Startup Details -->
+
+<div class="form-section">
+
+<h2>Startup Information</h2>
+
+<div class="form-grid">
+
+<input
+type="text"
+placeholder="Startup Name"
+required>
+
+<input
+type="text"
+placeholder="Website URL">
+
+<select required>
+
+<option value="">
+Select Industry
+</option>
+
+<option>
+Artificial Intelligence
+</option>
+
+<option>
+FinTech
+</option>
+
+<option>
+HealthTech
+</option>
+
+<option>
+SaaS
+</option>
+
+<option>
+E-Commerce
+</option>
+
+<option>
+ClimateTech
+</option>
+
+</select>
+
+<select required>
+
+<option value="">
+Startup Stage
+</option>
+
+<option>Idea</option>
+<option>MVP</option>
+<option>Seed</option>
+<option>Series A</option>
+<option>Series B</option>
+
+</select>
+
+</div>
+
+</div>
+
+<!-- Funding Details -->
+
+<div class="form-section">
+
+<h2>Funding Requirements</h2>
+
+<div class="form-grid">
+
+<input
+type="number"
+placeholder="Funding Required ($)"
+required>
+
+<input
+type="number"
+placeholder="Current Annual Revenue">
+
+<input
+type="number"
+placeholder="Monthly Active Users">
+
+<input
+type="number"
+placeholder="Team Size">
+
+</div>
+
+</div>
+
+<!-- Startup Description -->
+
+<div class="form-section">
+
+<h2>Business Overview</h2>
+
+<textarea
+placeholder="Describe your startup..."
+required>
+</textarea>
+
+<textarea
+placeholder="What problem are you solving?"
+required>
+</textarea>
+
+<textarea
+placeholder="Why is your solution unique?"
+required>
+</textarea>
+
+</div>
+
+<!-- Upload -->
+
+<div class="form-section">
+
+<h2>Pitch Deck</h2>
+
+<input
+type="file"
+accept=".pdf,.ppt,.pptx">
+
+</div>
+
+<button
+type="submit"
+class="btn-primary submit-btn">
+
+Submit Application
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<div id="successModal" class="modal">
+
+<div class="modal-content">
+
+<h2>
+Application Submitted!
+</h2>
+
+<p>
+Our investment team will review your application.
+</p>
+
+<button
+onclick="closeModal()"
+class="btn-primary">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+<script src="funding.js"></script>
+
+</body>
+</html>
